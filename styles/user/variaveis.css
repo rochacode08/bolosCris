@@ -1,0 +1,26 @@
+:root {
+  --danger: #FF5959;
+
+  --input-base: #1C1F21;
+  --input-stroke: #363B40;
+  --input-placeholder: #869198;
+
+  --shape-background: #131516;
+  --shape-body: #212427;
+  --shape-button: #2D3136;
+  --shape-hover: #383D42;
+
+  --text-body: #C8CDD0;
+  --text-heading: #F9F9F9;
+
+  --brand-light: #59B2FF;
+  --brand-mid: #3487CF;
+  --brand-dark: #1D6FB6;
+  --brand-pink: #FF2296;
+  --brand-yellow: #FFDB58;
+  --brand-blue-light: #003AB3;
+  --brand-blue-dark: #00194D;
+  --brand-purple: #8B5CF6;
+  --brand-green: #10B981;
+  --brand-orange: #F59E0B;
+}
