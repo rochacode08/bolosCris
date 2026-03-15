@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Faça seu cadastro - Bolos da Cris</title>
+
+    <link rel="icon" type="image/png" href="../assets/icons/logo.svg">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../styles/user/cadastro.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="left-section">
+      <div class="content-wrapper">
+        <h1>
+          Crie sua conta na <span>Bolos da Cris</span> e viva momentos mais <span>doces</span>
+        </h1>
+
+        <p class="subtitle">
+          Cadastre-se e receba ofertas exclusivas, acompanhe seus pedidos e descubra novos sabores incríveis!
+        </p>
+
+        <img src="../assets/images/cadastro_login.png"
+          alt="Dois bolos com fundo circular amarelo com estrelas brancas redor">
+      </div>
+
+
+    </div>
+
+    <div class="right-section">
+      <div class="form-container">
+        <div class="center">
+          <h2>Criar Conta</h2>
+          <p class="form-subtitle">Preencha os dados abaixo para se cadastrar</p>
+        </div>
+
+        <form class="signup-form" action="#" method="post">
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="username" placeholder="Nome completo" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nascimento">Data de Nascimento</label>
+              <input type="date" id="nascimento" name="nascimento" placeholder="dd/mm/aaaa" required>
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@gmail.com" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group password-group">
+              <label for="senha">Senha</label>
+              <div class="password-wrapper">
+                <input type="password" id="senha" name="password" placeholder="Mínimo 6 caracteres" required>
+                <img src="../assets/icons/closed-eye.svg" alt="Mostrar Senha" class="toggle-password"
+                  data-target="senha" role="button" tabindex="0">
+              </div>
+            </div>
+            <div class="form-group password-group">
+              <label for="confirmar-senha">Confirmar Senha</label>
+              <div class="password-wrapper">
+                <input type="password" id="confirmar-senha" name="confirm_password" placeholder="Repita a senha"
+                  required>
+                <img src="../assets/icons/closed-eye.svg" alt="Mostrar Senha" class="toggle-password"
+                  data-target="confirmar-senha" role="button" tabindex="0">
+              </div>
+            </div>
+          </div>
+
+          <div class="terms">
+            <div>
+              <input type="checkbox" id="terms-checkbox" name="terms" required>
+              <span> Aceito os <a class="sm" href="#">Termos e Condições</a> e com a <a class="sm" href="#">Política de
+                  Privacidade</a></span>
+            </div>
+
+            <div>
+              <input type="checkbox">
+              <span>Aceito receber atualizações e promoções por e-mail</span>
+            </div>
+
+            <div>
+              <input type="checkbox">
+              <span>Aceito receber atualizações e promoções por SMS</span>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn">CRIAR CONTA</button>
+
+          <p class="login-link">
+            Já tem uma conta? <a href="login.html" class="link">Faça Login</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/utils.js"></script>
+  <script src="../js/cadastro.js"></script>
+</body>
+
+</html>
