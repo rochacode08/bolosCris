@@ -1,0 +1,65 @@
+*, *::after, *::before{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --snitap-sun: #FFCD1E;
+  --snitap-sky-mid: #06B6D4;
+  --snitap-sky-light: #67E8F9;
+  --snitap-joy-mid: #DB2777;
+  --snitap-joy-light: #F472B6;
+  --snitap-leaf-mid: #16A34A;
+  
+
+  --text: #ffffff;
+  -highlights: #ffffff;
+  --background: #000000;
+
+  --ff-base: "Montserrat", sans-serif;
+
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 2.5rem;
+  --text-xlg: 4rem;
+}
+
+body {
+  background-color: #040504;
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+hmtl, button {
+  font: 500 1rem/1.5 "Montserrat", sans-serif;
+}
+
+h1, h2 {
+  font-family: "Syne", sans-serif;
+}
+
+h1 {
+  font-size: var(--text-xlg);
+  line-height: 1.25;
+  color: #F996D8;
+}
+
+h2 {
+  font-size: var(--text-lg);
+  line-height: 1.2;
+  color: white;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
